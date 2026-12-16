@@ -10,4 +10,4 @@ Thank you and enjoy your math studies!
 
 ## Copyright
 
-These books have been written by Mustafa, Aljadery. A senior at Cathedral Catholic High School. When using information on this page please cite. Thank you!
+These books have been written by [Mustafa Aljadery](https://mustafaaljadery.com), a senior at Cathedral Catholic High School. When using information on this page please cite. Thank you!
